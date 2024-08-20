@@ -1,0 +1,1 @@
+This are the User Stories for the development of the _Writter_ app: 
