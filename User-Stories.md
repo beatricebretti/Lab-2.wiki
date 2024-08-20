@@ -72,23 +72,33 @@ This are the User Stories for the development of the _Writter_ app:
 > - The user needs to be loggedin
 > - The user can tag other users using the `@` symbol followed by the `username`.
 > - Tags are clickable and lead to the tagged user’s profile.
-### 11. Following other Users
-- 
+### 11. Following/Unfollowing other Users
+- As a user, I want to follow other users, so that I can engage with my friends/people I'm interested in.
 - **Acceptance Criteria:** 
 > - The user needs to be loggedin
+> - The user can follow other user using a `follow` button.
+> - The amount of people followed/followers should be updated in the user's profile.
+> - The user can unfollow the user using the same button, but over hovering it must say `unfollow`.
 
 
 # Searching
-### 12. Search Posts by Hashtags
+### 12. Searching Posts by Hashtags
 - As a user, I want to search posts using hashtags, so that I can find content related to specific topics of interest.
 - **Acceptance Criteria:** 
 > - The user can search posts by entering a hashtag in a search bar.
 > - Results display all posts containing the searched hashtag.
 > - Clicking on a hashtag in a post redirects to posts using that hashtag.
-### 13. Search Posts by Trending
+### 13. Searching Posts by Trending
 - As a user, I want to see the most used hashtags of the day, so that I can discover trending topics.
 - **Acceptance Criteria:** 
 > - The user can view a list of the top trending hashtags of the day/week/etc (like a filter option).
 > - Clicking on a hashtag in a post redirects to posts using that hashtag.
 > - The trending list updates based on the comments and hashtags of that period of time.
+### 14. Searching Users
+- As a user, I want to be able to search other suers, so that I can discover people/friends.
+- **Acceptance Criteria:** 
+> - The user needs to be loggedin
+> - The user can view a list of persons that match the searching. 
+> - The user can click on a user and go to their profile to follow/just see their posts, etc.
+> - If the username searched doesn't exist it should show an error message (user not found).  
  
